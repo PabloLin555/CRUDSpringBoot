@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="b80b5e21-9d70-4c48-a54f-5bf1b8acbf5d" name="Changes" comment="Pagination Added.&#10;Filtering by genres and favourites in backend implemented.&#10;Regorganized project structure and file locations." />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="HTML File" />
+        <option value="TypeScript File" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$/.." value="feature/34.Filter" />
+      </map>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;PabloLin555&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://PabloLin55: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@github.com/AlberRC/tfg-game-gestion.git&quot;,
+    &quot;accountId&quot;: &quot;cf9f626c-821e-4194-a077-bf0738543a54&quot;
+  }
+}</component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3DOwJRr1EkEQBpzzpNskzeg7L69" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "DefaultHtmlFileTemplate": "HTML File",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "feature/39.Pagination",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "/home/pablol/Desktop/tfg-game-gestion (Copy)/frontend",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "yarn",
+    "ts.external.directory.path": "/home/pablol/Desktop/tfg-game-gestion (Copy)/frontend/node_modules/typescript/lib",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/src/app/features/game/services" />
+      <recent name="$PROJECT_DIR$/src/app/features/steam/services" />
+    </key>
+  </component>
+  <component name="RunManager" selected="npm.Angular CLI Server">
+    <configuration name="Angular Application" type="JavascriptDebugType" uri="http://localhost:4200">
+      <method v="2" />
+    </configuration>
+    <configuration name="Angular CLI Server" type="js.build_tools.npm">
+      <package-json value="$PROJECT_DIR$/package.json" />
+      <command value="run" />
+      <scripts>
+        <script value="start" />
+      </scripts>
+      <node-interpreter value="project" />
+      <envs />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="b80b5e21-9d70-4c48-a54f-5bf1b8acbf5d" name="Changes" comment="" />
+      <created>1778166351978</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1778166351978</updated>
+      <workItem from="1778166356096" duration="153000" />
+      <workItem from="1778224765198" duration="10955000" />
+      <workItem from="1778329309787" duration="4212000" />
+      <workItem from="1778484840045" duration="12377000" />
+      <workItem from="1778567630622" duration="94000" />
+      <workItem from="1778570263383" duration="14059000" />
+      <workItem from="1778670477409" duration="8877000" />
+      <workItem from="1779197262021" duration="2619000" />
+    </task>
+    <task id="LOCAL-00001" summary="Implementation of steamId search.">
+      <option name="closed" value="true" />
+      <created>1778238867807</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1778238867807</updated>
+    </task>
+    <task id="LOCAL-00002" summary="Filter by genres and favorites.">
+      <option name="closed" value="true" />
+      <created>1778490725249</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1778490725249</updated>
+    </task>
+    <task id="LOCAL-00003" summary="Branch merged with 35.Profile">
+      <option name="closed" value="true" />
+      <created>1778491426574</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1778491426574</updated>
+    </task>
+    <task id="LOCAL-00004" summary="Pagination Added.&#10;Filtering by genres and favourites in backend implemented.&#10;Regorganized project structure and file locations.">
+      <option name="closed" value="true" />
+      <created>1778679964229</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1778679964229</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Implementation of steamId search." />
+    <MESSAGE value="Filter by genres and favorites." />
+    <MESSAGE value="Branch merged with 35.Profile" />
+    <MESSAGE value="Pagination Added.&#10;Filtering by genres and favourites in backend implemented.&#10;Regorganized project structure and file locations." />
+    <option name="LAST_COMMIT_MESSAGE" value="Pagination Added.&#10;Filtering by genres and favourites in backend implemented.&#10;Regorganized project structure and file locations." />
+  </component>
+</project>

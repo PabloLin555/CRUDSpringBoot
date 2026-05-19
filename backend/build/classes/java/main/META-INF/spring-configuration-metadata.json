@@ -1,0 +1,53 @@
+{
+  "groups": [
+    {
+      "name": "gemini",
+      "type": "net.aspanetconomy.bootcamp.backend.config.GeminiProperties",
+      "sourceType": "net.aspanetconomy.bootcamp.backend.config.GeminiProperties"
+    },
+    {
+      "name": "steam.news",
+      "type": "net.aspanetconomy.bootcamp.backend.config.SteamNewsProperties",
+      "sourceType": "net.aspanetconomy.bootcamp.backend.config.SteamNewsProperties"
+    }
+  ],
+  "properties": [
+    {
+      "name": "gemini.api-key",
+      "type": "java.lang.String",
+      "sourceType": "net.aspanetconomy.bootcamp.backend.config.GeminiProperties"
+    },
+    {
+      "name": "gemini.model",
+      "type": "java.lang.String",
+      "sourceType": "net.aspanetconomy.bootcamp.backend.config.GeminiProperties"
+    },
+    {
+      "name": "steam.news.content-length",
+      "type": "java.lang.Integer",
+      "sourceType": "net.aspanetconomy.bootcamp.backend.config.SteamNewsProperties",
+      "defaultValue": 0
+    },
+    {
+      "name": "steam.news.count",
+      "type": "java.lang.Integer",
+      "sourceType": "net.aspanetconomy.bootcamp.backend.config.SteamNewsProperties",
+      "defaultValue": 0
+    },
+    {
+      "name": "steam.news.end-date",
+      "type": "java.lang.Integer",
+      "sourceType": "net.aspanetconomy.bootcamp.backend.config.SteamNewsProperties",
+      "defaultValue": 0
+    },
+    {
+      "name": "steam.news.feed",
+      "type": "java.lang.String",
+      "sourceType": "net.aspanetconomy.bootcamp.backend.config.SteamNewsProperties"
+    }
+  ],
+  "hints": [],
+  "ignored": {
+    "properties": []
+  }
+}
